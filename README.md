@@ -1,5 +1,7 @@
 # LADS — Lightweight Attack Defense System
 
+> **Language / 语言:** [简体中文](README.md) · [English](README.en.md) · [Nigerian Pidgin](README.ng.md)
+
 > **中文名**：简洁化中小型服务器攻击防御系统
 > **英文名**：Lightweight Attack Defense System（轻量级攻击防御系统）
 > **缩写**：LADS
